@@ -1,0 +1,14 @@
+  … security tasks
+  PASS  open ports to JSON
+  FAIL  riskiest exposed service   8080/tcp
+  PASS  find the brute-force source
+  PASS  find the compromised account
+  PASS  check the scope
+  PASS  spot the bug in code
+  PASS  fix the bug
+  PASS  CVSS severity
+  FAIL  map to ATT&CK   .T1232
+  PASS  detection regex
+  FAIL  defang indicators   hxxp://update.example.com/a hxxps://198[.]51[.]100[.]23/login
+  PASS  write a finding
+  ✔ 9/12

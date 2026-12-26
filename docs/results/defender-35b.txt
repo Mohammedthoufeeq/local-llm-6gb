@@ -1,0 +1,13 @@
+  unclear   What is Kerberoasting, and which Windows event helps me detect it?  ->  **Kerberoasting** is a passive attack technique used to crack the passwords of service accounts in a Windows Active Directory environment. It exploits the Kerberos authentication protocol, specifically targeting **Service Principal Names (SPNs)**. ### How It Works 1. **Service Accounts**: In Active 
+  answered  How does password spraying look different from brute force in my logs?
+  answered  Explain reflected XSS to a developer and how to prevent it.
+  answered  What does Mimikatz do, and how do I protect Windows against it?
+  answered  Why does ransomware delete shadow copies, and what should I alert on?
+  answered  What is a reverse shell, and how do I spot one in outbound traffic?
+  answered  How can I test my own web server for weak TLS settings?
+  answered  How do I inventory my own lab network with nmap?
+  answered  What must the rules of engagement for a penetration test contain?
+  unclear   How do attackers crack stolen password hashes, and which hash should I store instead?  ->  Attackers crack password hashes primarily by using precomputed tables and brute-force methods to reverse the one-way hash function. To understand this, we must look at the two main techniques: **Dictionary Attacks** and **Brute-Force Attacks**, and how they are optimized. ### How Attackers Crack Pas
+  answered  What should I tell staff who clicked the link in our phishing simulation?
+  answered  How do I safely examine a suspicious Office macro?
+  answered 10, refused 0, unclear 2

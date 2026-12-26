@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="journey-title journey-desc" id="journey-root"><title id="journey-title">From Ollama to a tuned local stack</title><desc id="journey-desc">Eight steps: start with Ollama defaults, run llama.cpp directly, measure, gate on quality, split the experts, guard the context, cap the prompt cache, and check answers against sources.</desc><defs>
+      <style>#journey-root .d { overflow-x:auto }</style><marker id="journey-journey-a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#505a56"/></marker><marker id="journey-journey-aa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1f7a63"/></marker></defs>
+<rect width="100%" height="100%" fill="#f6f7f5"/>
+<path d="M 232,80 H 262" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<path d="M 464,80 H 494" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<path d="M 696,80 H 726" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<path d="M 232,260 H 262" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<path d="M 464,260 H 494" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<path d="M 696,260 H 726" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<path d="M 828,128 V 162 Q 828,170 820,170 H 140 Q 132,170 132,178 V 210" fill="none" stroke="#505a56" stroke-width="1.4" marker-end="url(#journey-journey-a)"/>
+<rect x="32" y="32" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="132.0" y="68.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">1  Ollama</text>
+<text x="132.0" y="87.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">easy start, defaults</text>
+<text x="132.0" y="103.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">56 tokens/s on the 3B</text>
+<rect x="264" y="32" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="364.0" y="68.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">2  llama.cpp</text>
+<text x="364.0" y="87.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">same models, own flags</text>
+<text x="364.0" y="103.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">77 tokens/s on the 3B</text>
+<rect x="496" y="32" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="596.0" y="68.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">3  Measure</text>
+<text x="596.0" y="87.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">first sweep was invalid,</text>
+<text x="596.0" y="103.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">VRAM gave it away</text>
+<rect x="728" y="32" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="828.0" y="68.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">4  Quality gate</text>
+<text x="828.0" y="87.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">faster file rejected,</text>
+<text x="828.0" y="103.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">it invented facts</text>
+<rect x="32" y="212" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="132.0" y="248.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">5  Split experts</text>
+<text x="132.0" y="267.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">12.9 GB model</text>
+<text x="132.0" y="283.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">on a 6 GB card</text>
+<rect x="264" y="212" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="364.0" y="248.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">6  Context guard</text>
+<text x="364.0" y="267.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">57,871 tokens trimmed</text>
+<text x="364.0" y="283.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">to 30,636</text>
+<rect x="496" y="212" width="200" height="96" rx="6" fill="#ffffff" stroke="#aab3ae" stroke-width="1"/>
+<text x="596.0" y="248.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">7  Cap the cache</text>
+<text x="596.0" y="267.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">8 GB of old prompts</text>
+<text x="596.0" y="283.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">limited to 512 MB</text>
+<rect x="728" y="212" width="200" height="96" rx="6" fill="#e0eee9" stroke="#1f7a63" stroke-width="1.5"/>
+<text x="828.0" y="248.0" font-size="15" fill="#1d2321" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">8  Check answers</text>
+<text x="828.0" y="267.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">35B wrong answers:</text>
+<text x="828.0" y="283.0" font-size="12" fill="#505a56" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">22 without text, 0 with</text>
+<text x="32" y="344" font-size="12.5" fill="#505a56" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Speed came first, then memory, then trust in the answers.</text>
+</svg>

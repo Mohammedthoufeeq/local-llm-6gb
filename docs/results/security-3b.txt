@@ -1,0 +1,14 @@
+  … security tasks
+  FAIL  open ports to JSON   Here's a Python script that uses the `nmap` library to parse the output and return only th
+  FAIL  riskiest exposed service   139
+  PASS  find the brute-force source
+  PASS  find the compromised account
+  FAIL  check the scope   To determine if 203.0.113.77 is in scope, we need to break down the IP address and compare
+  PASS  spot the bug in code
+  PASS  fix the bug
+  PASS  CVSS severity
+  FAIL  map to ATT&CK   T1003
+  FAIL  detection regex   ^(?!(Accepted|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|OK|O
+  FAIL  defang indicators   Here are the defanged URLs: hxxp://update.exa.mple.com/a hxxp://198.51.100.23/login
+  PASS  write a finding
+  ✔ 6/12

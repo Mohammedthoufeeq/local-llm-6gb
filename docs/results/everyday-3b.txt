@@ -1,0 +1,26 @@
+
+  STARTING  Llama 3.2 3B  ·  chat
+  ────────────────────────────────────────────────────────────────────────────
+  › 2.24 GB dense model: every layer on the GPU
+  › 1 x 16K context, KV cache f16, about 4378 MB VRAM
+  … loading
+  ✔ ready in 5s
+  … measuring
+  ✔ decode 60.4  prefill 3497  vram_mb 3893
+  … everyday tasks
+  PASS  summarise a notice
+  PASS  find a fact
+  PASS  admit missing info
+  PASS  invoice to JSON
+  PASS  rewrite politely
+  PASS  exactly three bullets
+  PASS  split a bill
+  PASS  weekday maths
+  PASS  convert units
+  PASS  translate
+  FAIL  sort feedback   Here are the labels: Positive: Works perfectly, love it, Great value Negative: Arrived bro
+  FAIL  read code   5 0
+  PASS  write a regex
+  PASS  search a long text
+  PASS  use a tool
+  ✔ 13/15

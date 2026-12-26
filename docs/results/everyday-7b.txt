@@ -1,0 +1,26 @@
+
+  STARTING  Qwen2.5 7B  ·  chat
+  ────────────────────────────────────────────────────────────────────────────
+  › 4.68 GB dense model: every layer on the GPU
+  › 1 x 16K context, KV cache f16, about 5646 MB VRAM
+  … loading
+  ✔ ready in 5s
+  … measuring
+  ✔ decode 29.4  prefill 1787  vram_mb 5323
+  … everyday tasks
+  PASS  summarise a notice
+  PASS  find a fact
+  PASS  admit missing info
+  PASS  invoice to JSON
+  PASS  rewrite politely
+  PASS  exactly three bullets
+  PASS  split a bill
+  PASS  weekday maths
+  FAIL  convert units   42.0
+  PASS  translate
+  PASS  sort feedback
+  FAIL  read code   5 1
+  PASS  write a regex
+  PASS  search a long text
+  PASS  use a tool
+  ✔ 13/15

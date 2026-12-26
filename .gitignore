@@ -1,0 +1,20 @@
+# weights, binaries and downloads never belong in git
+*.gguf
+*.part
+llama.cpp/
+models/*
+!models/.gitkeep
+# local state (settings.json holds your private API key)
+settings.json
+registry.json
+state.json
+*.tmp
+logs/
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+node_modules/
+test-results/
+playwright-report/

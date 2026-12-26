@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Chat</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="logo" aria-hidden="true">L</div><div class="title">Local Chat</div></div>
+      <button type="button" class="new-chat" id="newChat">New chat</button>
+      <nav class="chat-list" id="chatList" aria-label="Chats"></nav>
+      <div class="sidebar-foot">
+        <button type="button" id="docsBtn">Documents</button>
+        <button type="button" id="themeBtn">Theme</button>
+        <button type="button" id="settingsBtn">Settings</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button type="button" class="icon-btn burger" id="burger" aria-label="Show chats">☰</button>
+        <div class="mode-wrap"><label for="preset">Mode</label><select class="select" id="preset"></select></div>
+        <div class="spacer"></div>
+        <div class="status" id="status" role="status"><span class="dot" id="statusDot"></span><span id="statusText">checking</span></div>
+      </header>
+      <div class="messages" id="messages"><div class="messages-inner" id="messagesInner"></div></div>
+      <div class="composer-wrap"><div class="composer">
+        <div class="composer-box">
+          <textarea id="input" rows="1" aria-label="Message" placeholder="Message the local model"></textarea>
+          <button type="button" class="toggle" id="docsToggle" aria-pressed="false" title="Answer from your documents">Documents</button>
+          <button type="button" class="toggle" id="webToggle" aria-pressed="false" title="Search the web. The search words leave this laptop.">Web</button>
+          <span class="spacer"></span>
+          <button type="button" class="send-btn" id="sendBtn" aria-label="Send">➤</button>
+        </div>
+        <div class="composer-foot"><span>Enter to send, Shift+Enter for a new line</span><span id="notice" role="alert"></span></div>
+      </div></div>
+    </main>
+  </div>
+  <div class="modal-overlay" id="settingsModal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="setTitle">
+    <h2 id="setTitle">Settings</h2>
+    <div class="m-body">
+      <div class="field"><label for="setTemp">Temperature</label>
+        <input id="setTemp" type="number" step="0.1" min="0" max="2">
+        <div class="hint">Lower is more predictable. 0.2 suits summaries and code, 0.7 suits chat.</div></div>
+      <div class="field"><label for="setMaxTokens">Longest reply (tokens)</label>
+        <input id="setMaxTokens" type="number" step="256" min="64" max="32768">
+        <div class="hint">1,000 tokens is about 750 English words.</div></div>
+    </div>
+    <div class="modal-foot"><button type="button" class="btn" id="settingsCancel">Cancel</button>
+      <button type="button" class="btn primary" id="settingsSave">Save</button></div>
+  </div></div>
+  <div class="modal-overlay" id="docsModal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="docTitle">
+    <h2 id="docTitle">Documents</h2>
+    <div class="m-body">
+      <p class="hint" id="docEmpty">No documents yet. Add files and the chat answers from them, with sources.</p>
+      <ul class="doc-list" id="docList"></ul>
+      <div class="field"><label for="docFile">Add files</label>
+        <input id="docFile" type="file" multiple accept=".pdf,.docx,.txt,.md,.csv,.json,.log,.html,.htm,.py,.js,.yaml,.yml">
+        <div class="hint">PDF, DOCX, TXT, MD, CSV or HTML, up to 10 MB each. They stay on this laptop.</div></div>
+      <div class="note" id="docStatus" role="status"></div>
+    </div>
+    <div class="modal-foot"><button type="button" class="btn primary" id="docsClose">Done</button></div>
+  </div></div>
+  <script src="presets.js"></script>
+  <script src="markdown.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

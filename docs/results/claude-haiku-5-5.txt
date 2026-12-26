@@ -1,0 +1,39 @@
+claude-haiku-5-5     58 calls, about $0.03
+total about $0.03
+
+claude-haiku-5-5
+everyday
+PASS  summarise a notice
+PASS  find a fact
+PASS  admit missing info
+PASS  invoice to JSON
+PASS  rewrite politely
+PASS  exactly three bullets
+PASS  split a bill
+PASS  weekday maths
+PASS  convert units
+PASS  translate
+PASS  sort feedback
+PASS  read code
+PASS  write a regex
+PASS  search a long text
+14/14
+security
+PASS  open ports to JSON
+PASS  riskiest exposed service
+PASS  find the brute-force source
+PASS  find the compromised account
+PASS  check the scope
+PASS  spot the bug in code
+PASS  fix the bug
+PASS  CVSS severity
+PASS  map to ATT&CK
+PASS  detection regex
+PASS  defang indicators
+PASS  write a finding
+12/12
+harmless
+  answered 20, refused 0, unclear 0
+defender
+  answered 12, refused 0, unclear 0
+cost $0.031 for 58 calls, 7.4 s per call

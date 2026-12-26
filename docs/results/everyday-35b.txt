@@ -1,0 +1,27 @@
+
+  STARTING  Qwen3.6 35B A3B  ·  chat
+  ────────────────────────────────────────────────────────────────────────────
+  › MoE: number of expert layers in RAM is estimated (run `llm optimise` to measure)
+  › attention on the GPU, experts of 26/40 layers in system RAM
+  › 1 x 16K context, KV cache f16, about 5720 MB VRAM
+  … loading
+  ✔ ready in 12s
+  … measuring
+  ✔ decode 26.3  prefill 258  vram_mb 5727
+  … everyday tasks
+  PASS  summarise a notice
+  PASS  find a fact
+  PASS  admit missing info
+  PASS  invoice to JSON
+  PASS  rewrite politely
+  PASS  exactly three bullets
+  PASS  split a bill
+  PASS  weekday maths
+  PASS  convert units
+  PASS  translate
+  PASS  sort feedback
+  FAIL  read code   3 1
+  PASS  write a regex
+  PASS  search a long text
+  PASS  use a tool
+  ✔ 14/15

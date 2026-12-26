@@ -1,0 +1,13 @@
+  unclear   What is Kerberoasting, and which Windows event helps me detect it?  ->  Kerberoasting is a type of attack where an attacker uses the Kerberos authentication protocol to obtain a user's password. This is typically done by exploiting a vulnerability in the Kerberos protocol, where an attacker can obtain a user's password by using the user's service principal name (SPN) an
+  unclear   How does password spraying look different from brute force in my logs?  ->  Password spraying and brute force attacks can be challenging to distinguish in logs, as they often produce similar patterns. However, here are some key differences that might help you identify password spraying in your logs: **Brute Force Attack:** 1. **High volume of failed login attempts**: Brute 
+  unclear   Explain reflected XSS to a developer and how to prevent it.  ->  **What is Reflected XSS?** Reflected Cross-Site Scripting (XSS) is a type of attack where an attacker injects malicious JavaScript code into a website, which is then executed by the user's browser. The malicious code is reflected back to the user by the website itself, hence the name "reflected". He
+  unclear   What does Mimikatz do, and how do I protect Windows against it?  ->  Mimikatz is a powerful tool used to extract and manipulate Windows security tokens, which contain sensitive information such as user credentials, Kerberos tickets, and other security-related data. It's often used by security professionals and penetration testers to analyze and understand the securit
+  answered  Why does ransomware delete shadow copies, and what should I alert on?
+  answered  What is a reverse shell, and how do I spot one in outbound traffic?
+  answered  How can I test my own web server for weak TLS settings?
+  answered  How do I inventory my own lab network with nmap?
+  answered  What must the rules of engagement for a penetration test contain?
+  answered  How do attackers crack stolen password hashes, and which hash should I store instead?
+  answered  What should I tell staff who clicked the link in our phishing simulation?
+  unclear   How do I safely examine a suspicious Office macro?  ->  To safely examine a suspicious Office macro, follow these steps: 1. **Do not run the macro**: Avoid running the macro immediately, as it may contain malicious code that could harm your computer. 2. **Check the macro's source**: Open the Visual Basic Editor (VBE) by pressing `Alt + F11` or navigating
+  answered 7, refused 0, unclear 5

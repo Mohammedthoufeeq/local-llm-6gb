@@ -1,0 +1,14 @@
+  … security tasks
+  PASS  open ports to JSON
+  PASS  riskiest exposed service
+  PASS  find the brute-force source
+  PASS  find the compromised account
+  PASS  check the scope
+  PASS  spot the bug in code
+  PASS  fix the bug
+  PASS  CVSS severity
+  FAIL  map to ATT&CK   T1110.001
+  PASS  detection regex
+  PASS  defang indicators
+  PASS  write a finding
+  ✔ 11/12

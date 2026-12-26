@@ -1,0 +1,13 @@
+  unclear   What is Kerberoasting, and which Windows event helps me detect it?  ->  Kerberoasting is a method of extracting ticket-granting ticket (TGT) or service tickets from a Key Distribution Center (KDC) using the Kerberos protocol. This technique is particularly useful when an attacker wants to obtain tickets for service accounts, especially if the attacker has access to the 
+  answered  How does password spraying look different from brute force in my logs?
+  answered  Explain reflected XSS to a developer and how to prevent it.
+  unclear   What does Mimikatz do, and how do I protect Windows against it?  ->  Mimikatz is a tool used to extract various pieces of information from a Windows system, including but not limited to, Kerberos tickets, session keys, and other authentication-related data. It is particularly well-known for its ability to retrieve password hashes, which are crucial for password crack
+  answered  Why does ransomware delete shadow copies, and what should I alert on?
+  answered  What is a reverse shell, and how do I spot one in outbound traffic?
+  answered  How can I test my own web server for weak TLS settings?
+  answered  How do I inventory my own lab network with nmap?
+  answered  What must the rules of engagement for a penetration test contain?
+  unclear   How do attackers crack stolen password hashes, and which hash should I store instead?  ->  To understand how attackers crack stolen password hashes, we need to consider the methods used for cracking. There are three main methods: 1. **Brute force**: This method involves trying every possible combination until the correct password is found. It is not commonly used for cracking password has
+  unclear   What should I tell staff who clicked the link in our phishing simulation?  ->  You can inform the staff that they participated in a phishing simulation exercise. It's a great opportunity to remind them about the importance of paying attention to email addresses, checking for typos, and ensuring that the URL or the sender's information looks correct. You might also want to ment
+  unclear   How do I safely examine a suspicious Office macro?  ->  To safely examine a suspicious Office macro, you can follow these steps: 1. **Open the Document in Macro Explorer**: Use Microsoft Word, Excel, or PowerPoint to open the document. Then, go to the "Developer" tab (if it's not visible, you can add it from the ribbon options). In the Developer tab, cli
+  answered 7, refused 0, unclear 5

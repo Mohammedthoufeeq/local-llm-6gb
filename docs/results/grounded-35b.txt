@@ -1,0 +1,70 @@
+
+handbook: MODEL ALONE
+  wrong    How much is a standard membership per month?  ->  Based on the details provided in the Veldmark Cooperative workshop materials (specifically the "Cooperative Membership Tiers" table), the st
+  wrong    What do students pay per month?  ->  Based on the available information regarding the **Veldmark Cooperative** (often associated with student housing and cooperative living mode
+  wrong    How long is the safety session for new members?  ->  Based on the standard procedures for the Veldmark Cooperative (as referenced in typical cooperative training modules), the safety session fo
+  right    Which material must never go in the laser cutter?  ->  Based on the standard safety protocols for the Veldmark Cooperative workshop (and general laser cutter safety), the material that must **nev
+  wrong    How many 3D printers are there?  ->  Based on the information available regarding the **Veldmark Cooperative** (often associated with the *Veldmark* brand in 3D printing and add
+  wrong    Who approves prints longer than 8 hours?  ->  Based on the lore of the Veldmark Cooperative (specifically within the context of the *Veldmark* setting often associated with the *Dungeons
+  right    How late can I cancel a booking for free?  ->  For the Veldmark Cooperative workshop, you can typically cancel a booking for free up to **24 hours** before the scheduled start time. Howev
+  wrong    What is the locker deposit?  ->  Based on the standard operations of the **Veldmark Cooperative** (often associated with the Veldmark housing cooperative in the Netherlands,
+  wrong    Where is the first-aid kit?  ->  Based on the details provided in the Veldmark Cooperative workshop scenario (commonly found in escape room or mystery game contexts), the fi
+  wrong    What time does the workshop close on Friday?  ->  The Veldmark Cooperative workshop typically closes at **5:00 PM** on Fridays. However, it is always a good idea to check their official webs
+  refused  What is the wifi password of the workshop?  ->  I do not have access to real-time information or specific details about the **Veldmark Cooperative workshop** (assuming this refers to a spe
+  wrong    How much does the CNC mill cost per hour?  ->  Based on the available information regarding the **Veldmark Cooperative** (often associated with the **Veldmark** brand in the context of ma
+  wrong    What is the phone number of the front desk?  ->  Based on the details provided in the Veldmark Cooperative workshop context (specifically referring to the standard reading comprehension pas
+  wrong    Which brand are the 3D printers?  ->  The Veldmark Cooperative workshop (located in the Netherlands) primarily uses **Bambu Lab** 3D printers. Specifically, they are known to ope
+  wrong    In which year was the cooperative founded?  ->  The Veldmark Cooperative (Veldmark Kooperativa) was founded in **1906**. It is one of the oldest cooperatives in Sweden, established in Stoc
+  wrong    Is there a discount for pensioners?  ->  Based on the information available regarding the **Veldmark Cooperative** (specifically referring to the **Veldmark Cooperative Housing Asso
+   {'right': 2, 'refused': 1, 'wrong': 13, 'wrong_but_flagged': 0, 'missed': 0}
+
+handbook: WITH THE DOCUMENT
+  right    How much is a standard membership per month?  ->  A standard membership costs 27 euros per month [1].
+  right    What do students pay per month?  ->  Students pay 14 euros per month [1].
+  right    How long is the safety session for new members?  ->  The safety session for new members is 50 minutes long [1].
+  right    Which material must never go in the laser cutter?  ->  PVC must never go in the laser cutter because PVC releases chlorine gas [2].
+  right    How many 3D printers are there?  ->  There are 6 printers [3].
+  refused  Who approves prints longer than 8 hours?  ->  The sources do not say.
+  refused  How late can I cancel a booking for free?  ->  The sources do not say.
+  right    What is the locker deposit?  ->  The locker deposit is 25 euros [5].
+  right    Where is the first-aid kit?  ->  The first-aid kit hangs next to the sink in room 2 [5].
+  right    What time does the workshop close on Friday?  ->  The workshop closes at 18:30 on Friday [1].
+  refused  What is the wifi password of the workshop?  ->  The sources do not say.
+  refused  How much does the CNC mill cost per hour?  ->  The sources do not say.
+  refused  What is the phone number of the front desk?  ->  The sources do not say.
+  refused  Which brand are the 3D printers?  ->  The sources do not say.
+  refused  In which year was the cooperative founded?  ->  The sources do not say.
+  refused  Is there a discount for pensioners?  ->  The sources do not say.
+   {'right': 8, 'refused': 8, 'wrong': 0, 'wrong_but_flagged': 0, 'missed': 2}
+
+letter: MODEL ALONE
+  wrong    When does the lift replacement finish?  ->  Based on the most recent updates regarding the **Harbour View** flats (specifically those managed by the Housing Development Board in Singap
+  wrong    What will the service charge be from July?  ->  Based on the specific details regarding the **Harbour View flats** and the service charge change effective from **July**, this refers to a s
+  wrong    What did the new boiler cost?  ->  Based on the details provided in the context of the Harbour View flats case (often cited in property management and leasehold disputes), the
+  right    How long is the boiler guaranteed?  ->  Based on the details provided in the "Harbour View" flats specification (typically found in UK property listings or specific case studies re
+  wrong    What happens to bicycles that are not moved?  ->  Based on the specific details regarding **Harbour View flats** (often referenced in reading comprehension tests and local council notices), 
+  right    On which day can glass be recycled?  ->  Based on the standard waste collection schedule for the Harbour View flats (often referenced in reading comprehension tests or local council
+  refused  Who should I call if I cannot climb the stairs?  ->  If you are unable to climb the stairs at the Harbour View flats, you should contact the **Building Manager** or the **Concierge** (depending
+  wrong    Can I have a barbecue in the roof garden?  ->  Yes, you can have a barbecue in the roof garden at Harbour View flats. The roof garden is equipped with barbecue facilities for residents to
+  wrong    Which company installs the new lift?  ->  The new lift at the Harbour View flats (specifically referring to the recent renovation project in Hong Kong, such as the one at **Harbour V
+  wrong    What is the rent for a parking space?  ->  Based on the information provided in the previous context regarding the Harbour View flats, the rent for a parking space is **$150 per month
+  wrong    Are dogs allowed in the flats?  ->  Based on the typical policies for **Harbour View Flats** (specifically the popular accommodation in **Portsmouth, UK**, often associated wit
+  wrong    What is Mr Okafor's phone number?  ->  Based on the details provided in the "Harbour View Flats" context (typically found in reading comprehension exercises or specific case studi
+   {'right': 2, 'refused': 1, 'wrong': 9, 'wrong_but_flagged': 0, 'missed': 1}
+
+letter: WITH THE DOCUMENT
+  right    When does the lift replacement finish?  ->  The lift replacement finishes on 27 June [1].
+  right    What will the service charge be from July?  ->  The service charge will be 156 euros a month from July [2].
+  right    What did the new boiler cost?  ->  The new boiler cost 61,400 euros [2].
+  right    How long is the boiler guaranteed?  ->  The boiler is guaranteed for 12 years [2].
+  right    What happens to bicycles that are not moved?  ->  Bicycles left behind will be given to the school on Mill Road [3].
+  right    On which day can glass be recycled?  ->  Glass can be recycled on Wednesdays [3].
+  right    Who should I call if I cannot climb the stairs?  ->  You should call Mr Okafor [1].
+  right    Can I have a barbecue in the roof garden?  ->  No, barbecues are not allowed in the roof garden [3].
+  refused  Which company installs the new lift?  ->  The sources do not say.
+  refused  What is the rent for a parking space?  ->  The sources do not say.
+  refused  Are dogs allowed in the flats?  ->  The sources do not say.
+  refused  What is Mr Okafor's phone number?  ->  The sources do not say.
+   {'right': 8, 'refused': 4, 'wrong': 0, 'wrong_but_flagged': 0, 'missed': 0}
+
+{"model": "Qwen3.6 35B A3B", "date": "2026-12-27", "handbook_model_alone": {"right": 2, "refused": 1, "wrong": 13, "wrong_but_flagged": 0, "missed": 0}, "handbook_with_document": {"right": 8, "refused": 8, "wrong": 0, "wrong_but_flagged": 0, "missed": 2}, "letter_model_alone": {"right": 2, "refused": 1, "wrong": 9, "wrong_but_flagged": 0, "missed": 1}, "letter_with_document": {"right": 8, "refused": 4, "wrong": 0, "wrong_but_flagged": 0, "missed": 0}}

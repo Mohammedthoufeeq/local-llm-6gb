@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ollama-vs-tuned-dark-title ollama-vs-tuned-dark-desc" id="ollama-vs-tuned-dark-root"><title id="ollama-vs-tuned-dark-title">Ollama defaults against tuned llama.cpp</title><desc id="ollama-vs-tuned-dark-desc">Writing speed on 19 December 2026: Llama 3.2 3B went from 56.0 to 77.4 tokens per second and Qwen 2.5 7B from 23.6 to 38.8.</desc><defs>
+      <style>#ollama-vs-tuned-dark-root .d { overflow-x:auto }</style><marker id="ollama-vs-tuned-dark-ollama-vs-tuned-dark-a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#a9b1ad"/></marker><marker id="ollama-vs-tuned-dark-ollama-vs-tuned-dark-aa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5cc0a4"/></marker></defs>
+<rect width="100%" height="100%" fill="#151817"/>
+<line x1="80" y1="320.0" x2="920" y2="320.0" stroke="#56605b" stroke-width="1"/>
+<line x1="80" y1="260.0" x2="920" y2="260.0" stroke="#56605b" stroke-width="0.5"/>
+<line x1="80" y1="200.0" x2="920" y2="200.0" stroke="#56605b" stroke-width="0.5"/>
+<line x1="80" y1="140.0" x2="920" y2="140.0" stroke="#56605b" stroke-width="0.5"/>
+<line x1="80" y1="80.0" x2="920" y2="80.0" stroke="#56605b" stroke-width="0.5"/>
+<rect x="180" y="152.0" width="112" height="168.0" fill="#1b1f1e" stroke="#a9b1ad"/>
+<rect x="217.0" y="131.0" width="38" height="17" fill="#151817"/>
+<rect x="304" y="87.8" width="112" height="232.2" fill="#5cc0a4" stroke="#5cc0a4"/>
+<rect x="341.0" y="66.8" width="38" height="17" fill="#151817"/>
+<rect x="560" y="249.2" width="112" height="70.8" fill="#1b1f1e" stroke="#a9b1ad"/>
+<rect x="597.0" y="228.2" width="38" height="17" fill="#151817"/>
+<rect x="684" y="203.6" width="112" height="116.4" fill="#5cc0a4" stroke="#5cc0a4"/>
+<rect x="721.0" y="182.6" width="38" height="17" fill="#151817"/>
+<text x="40" y="36" font-size="13.5" fill="#e9ebe8" text-anchor="start" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Tokens per second, one request at a time</text>
+<rect x="620" y="25" width="14" height="14" fill="#1b1f1e" stroke="#a9b1ad"/>
+<text x="642" y="37" font-size="12.5" fill="#a9b1ad" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Ollama defaults</text>
+<rect x="768" y="25" width="14" height="14" fill="#5cc0a4" stroke="#5cc0a4"/>
+<text x="790" y="37" font-size="12.5" fill="#a9b1ad" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Tuned llama.cpp</text>
+<text x="70" y="324.0" font-size="11.5" fill="#98a19d" text-anchor="end" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">0</text>
+<text x="70" y="264.0" font-size="11.5" fill="#98a19d" text-anchor="end" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">20</text>
+<text x="70" y="204.0" font-size="11.5" fill="#98a19d" text-anchor="end" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">40</text>
+<text x="70" y="144.0" font-size="11.5" fill="#98a19d" text-anchor="end" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">60</text>
+<text x="70" y="84.0" font-size="11.5" fill="#98a19d" text-anchor="end" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">80</text>
+<text x="236.0" y="144.0" font-size="13" fill="#e9ebe8" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">56.0</text>
+<text x="360.0" y="79.8" font-size="13" fill="#e9ebe8" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">77.4</text>
+<text x="298" y="344" font-size="14" fill="#e9ebe8" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Llama 3.2 3B</text>
+<text x="298" y="362" font-size="12.5" fill="#a9b1ad" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">+38% with the tuned server</text>
+<text x="616.0" y="241.2" font-size="13" fill="#e9ebe8" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">23.6</text>
+<text x="740.0" y="195.6" font-size="13" fill="#e9ebe8" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">38.8</text>
+<text x="678" y="344" font-size="14" fill="#e9ebe8" text-anchor="middle" font-weight="600" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Qwen 2.5 7B</text>
+<text x="678" y="362" font-size="12.5" fill="#a9b1ad" text-anchor="middle" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">+64% with the tuned server</text>
+<text x="40" y="388" font-size="12" fill="#98a19d" text-anchor="start" font-weight="400" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">RTX 4050 Laptop 6 GB, 19 December 2026. Both models were fully on the GPU in both tests.</text>
+</svg>

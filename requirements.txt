@@ -1,0 +1,3 @@
+# Optional. The app runs without these.
+pypdf>=5      # read PDF files in the chat
+certifi       # root certificates for web pages (Python on Windows can miss some)
